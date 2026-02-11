@@ -1,0 +1,5 @@
+- [x] Update index.html: Change script src from '/src/main.js' to '/view/main.js'
+- [x] Update view/main.js: Change App import to './App.vue', router import to '../router'
+- [x] Update view/App.vue: Change component imports to '../src/components/HelloWorld.vue' and '../src/components/navbar.vue'
+- [x] Update router/index.js: Fix 'creatorRouter' to 'createRouter', change 'Component' to 'component' in routes
+- [ ] Run 'npm run dev' to test the app
